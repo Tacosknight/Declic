@@ -249,7 +249,17 @@ class FocusTimerService : Service() {
     ) {
         serviceScope.launch(Dispatchers.IO) {
             state.microStepId?.let { stepId ->
-                appContainer.taskRepository.setMicroStepDone(stepId = stepId, isDone = true)
+                val repo = appContainer.taskRepository
+                repo.setMicroStepDone(stepId = stepId, isDone = true)
+                // Si toutes les micro-étapes sont faites, la tâche est terminée :
+                // sinon elle reste "héros" du jour et la session reboucle dessus.
+                val parentId = state.taskId ?: repo.getMicroStepById(stepId)?.taskId
+                if (parentId != null) {
+                    val steps = repo.getStepsForTask(parentId)
+                    if (steps.isNotEmpty() && steps.all { it.isDone }) {
+                        repo.completeTask(parentId)
+                    }
+                }
             }
             if (guidedRoutineStep != null && guidedRoutineStep.isMedicationReminder) {
                 appContainer.routineRepository.logMedicationTaken(
