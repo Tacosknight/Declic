@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Déclic</string>
+    <string name="widget_current_focus_desc">Affiche ta priorité Hero actuelle, le chrono Focus et deux actions rapides.</string>
+    <string name="widget_quick_dump_desc">Capture rapide vers le Vide-tête et suivi de prise de traitement en 1 clic.</string>
+    <string name="tile_quick_capture_label">Déclic : + Idée</string>
+</resources>

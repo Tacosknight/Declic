@@ -1,0 +1,180 @@
+[
+  {
+    "id": "ranger_cuisine",
+    "title": "Ranger la cuisine",
+    "category": "Maison",
+    "keywords": ["cuisine", "vaisselle", "evier", "évier", "casserole", "assiette", "plan de travail"],
+    "steps": [
+      { "title": "Mettre uniquement les verres et tasses près de l'évier", "estimatedMinutes": 2 },
+      { "title": "Jeter les emballages qui traînent à la poubelle", "estimatedMinutes": 2 },
+      { "title": "Remplir l'évier d'eau chaude savonneuse ou ouvrir le lave-vaisselle", "estimatedMinutes": 1 },
+      { "title": "Laver ou ranger seulement 5 éléments", "estimatedMinutes": 3 },
+      { "title": "Passer un coup d'éponge sur une moitié du plan de travail", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "faire_lessive",
+    "title": "Faire une lessive",
+    "category": "Maison",
+    "keywords": ["lessive", "linge", "machine", "vetements", "vêtements", "etendre", "étendre", "laver"],
+    "steps": [
+      { "title": "Ramasser le linge qui traîne et le poser devant la machine", "estimatedMinutes": 2 },
+      { "title": "Mettre une seule brassée dans le tambour sans tout trier", "estimatedMinutes": 2 },
+      { "title": "Ajouter la lessive et fermer le hublot", "estimatedMinutes": 1 },
+      { "title": "Lancer le programme rapide ou habituel", "estimatedMinutes": 1 }
+    ]
+  },
+  {
+    "id": "email_administratif",
+    "title": "Envoyer un e-mail administratif",
+    "category": "Administratif",
+    "keywords": ["mail", "email", "e-mail", "courriel", "administratif", "ecrire", "écrire", "envoyer", "repondre", "répondre"],
+    "steps": [
+      { "title": "Ouvrir la boîte mail et cliquer sur Nouveau message", "estimatedMinutes": 1 },
+      { "title": "Saisir uniquement l'adresse du destinataire et un objet simple", "estimatedMinutes": 2 },
+      { "title": "Écrire 2 ou 3 phrases courtes sans chercher la perfection", "estimatedMinutes": 3 },
+      { "title": "Joindre le document si besoin puis cliquer sur Envoyer", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "rdv_medical",
+    "title": "Prendre un RDV médical",
+    "category": "Santé",
+    "keywords": ["medecin", "médecin", "docteur", "dentiste", "rdv", "rendez-vous", "doctolib", "sante", "santé", "ophtalmo", "kiné", "kine"],
+    "steps": [
+      { "title": "Ouvrir Doctolib ou trouver le numéro du cabinet", "estimatedMinutes": 2 },
+      { "title": "Vérifier deux créneaux libres dans ton agenda", "estimatedMinutes": 2 },
+      { "title": "Réserver le créneau ou passer l'appel rapide", "estimatedMinutes": 3 },
+      { "title": "Noter la date dans le calendrier avec un rappel", "estimatedMinutes": 1 }
+    ]
+  },
+  {
+    "id": "reviser_cours",
+    "title": "Réviser un cours",
+    "category": "Études",
+    "keywords": ["reviser", "réviser", "cours", "examen", "partiel", "etudier", "étudier", "fiche", "devoir", "memoire", "mémoire"],
+    "steps": [
+      { "title": "Ouvrir uniquement le chapitre ou le PDF concerné", "estimatedMinutes": 1 },
+      { "title": "Survoler les titres et sous-titres sans tout lire", "estimatedMinutes": 2 },
+      { "title": "Lire un seul paragraphe et surligner l'idée clé", "estimatedMinutes": 3 },
+      { "title": "Noter 3 mots-clés sur une feuille pour ancrer le début", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "faire_courses",
+    "title": "Faire les courses",
+    "category": "Quotidien",
+    "keywords": ["courses", "supermarche", "supermarché", "frigo", "acheter", "magasin", "liste", "epicerie", "épicerie"],
+    "steps": [
+      { "title": "Ouvrir le frigo et repérer 3 essentiels manquants", "estimatedMinutes": 2 },
+      { "title": "Noter une mini-liste de 5 articles maximum", "estimatedMinutes": 2 },
+      { "title": "Prendre les sacs réutilisables et les poser près de la porte", "estimatedMinutes": 1 },
+      { "title": "Mettre ses chaussures et partir", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "payer_facture",
+    "title": "Payer une facture ou démarche impôts",
+    "category": "Administratif",
+    "keywords": ["facture", "impots", "impôts", "payer", "banque", "virement", "loyer", "assurance", "mutuelle", "caf", "amende"],
+    "steps": [
+      { "title": "Retrouver la facture ou l'avis dans les mails ou le courrier", "estimatedMinutes": 2 },
+      { "title": "Ouvrir le site ou l'application bancaire", "estimatedMinutes": 2 },
+      { "title": "Vérifier le montant et valider le paiement ou le justificatif", "estimatedMinutes": 3 },
+      { "title": "Faire une capture d'écran de la confirmation", "estimatedMinutes": 1 }
+    ]
+  },
+  {
+    "id": "douche_survie",
+    "title": "Douche mode survie",
+    "category": "Bien-être",
+    "keywords": ["douche", "bain", "cheveux", "hygiene", "hygiène", "shampoing", "laver"],
+    "steps": [
+      { "title": "Poser une serviette propre et des vêtements confortables dans la salle de bain", "estimatedMinutes": 2 },
+      { "title": "Lancer une musique ou un podcast doux", "estimatedMinutes": 1 },
+      { "title": "Allumer l'eau à bonne température et juste entrer dessous", "estimatedMinutes": 2 },
+      { "title": "Laver uniquement l'essentiel puis sortir et s'envelopper", "estimatedMinutes": 3 }
+    ]
+  },
+  {
+    "id": "ranger_piece",
+    "title": "Ranger une pièce ou le bureau",
+    "category": "Maison",
+    "keywords": ["ranger", "chambre", "bureau", "desordre", "désordre", "bazar", "menage", "ménage", "salon", "lit"],
+    "steps": [
+      { "title": "Prendre un sac poubelle et ramasser uniquement les déchets visibles", "estimatedMinutes": 2 },
+      { "title": "Regrouper les vêtements qui traînent en un seul tas", "estimatedMinutes": 2 },
+      { "title": "Dégager uniquement la surface du bureau ou de la table", "estimatedMinutes": 3 },
+      { "title": "Remettre 3 objets à leur place habituelle", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "preparer_repas",
+    "title": "Préparer un repas simple",
+    "category": "Quotidien",
+    "keywords": ["repas", "cuisiner", "manger", "diner", "dîner", "dejeuner", "déjeuner", "faim", "pates", "pâtes"],
+    "steps": [
+      { "title": "Boire un grand verre d'eau et choisir l'option la plus simple", "estimatedMinutes": 1 },
+      { "title": "Sortir uniquement les 2 ou 3 ingrédients nécessaires", "estimatedMinutes": 2 },
+      { "title": "Lancer la cuisson (eau, poêle ou micro-ondes)", "estimatedMinutes": 2 },
+      { "title": "Servir dans une assiette sans attendre que tout soit parfait", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "appel_redoute",
+    "title": "Passer un appel redouté",
+    "category": "Communication",
+    "keywords": ["appeler", "appel", "telephone", "téléphone", "rappeler", "coup de fil"],
+    "steps": [
+      { "title": "Noter sur un papier ton nom, ton numéro de dossier et ta question en 1 phrase", "estimatedMinutes": 2 },
+      { "title": "Prendre deux grandes respirations et afficher le numéro", "estimatedMinutes": 1 },
+      { "title": "Appuyer sur Appeler et lire simplement ta phrase d'introduction", "estimatedMinutes": 3 },
+      { "title": "Noter la réponse obtenue juste après avoir raccroché", "estimatedMinutes": 1 }
+    ]
+  },
+  {
+    "id": "sortir_poubelles",
+    "title": "Sortir les poubelles",
+    "category": "Maison",
+    "keywords": ["poubelle", "poubelles", "dechets", "déchets", "recyclage", "carton", "cartons"],
+    "steps": [
+      { "title": "Fermer le sac poubelle plein", "estimatedMinutes": 1 },
+      { "title": "Mettre immédiatement un sac neuf au fond du bac", "estimatedMinutes": 1 },
+      { "title": "Poser le sac fermé devant la porte d'entrée", "estimatedMinutes": 1 },
+      { "title": "Descendre ou déposer le sac dans le conteneur", "estimatedMinutes": 3 }
+    ]
+  },
+  {
+    "id": "repondre_messages",
+    "title": "Répondre aux messages en attente",
+    "category": "Communication",
+    "keywords": ["message", "messages", "sms", "whatsapp", "texto", "discussion", "chat"],
+    "steps": [
+      { "title": "Ouvrir l'application et choisir une seule conversation", "estimatedMinutes": 1 },
+      { "title": "Écrire une réponse courte et honnête (sans t'excuser longuement)", "estimatedMinutes": 2 },
+      { "title": "Envoyer et fermer l'application si l'énergie baisse", "estimatedMinutes": 1 }
+    ]
+  },
+  {
+    "id": "preparer_affaires",
+    "title": "Préparer ses affaires avant de partir",
+    "category": "Quotidien",
+    "keywords": ["sac", "valise", "affaires", "partir", "sortir", "demain", "cles", "clés", "trajet"],
+    "steps": [
+      { "title": "Vérifier le trio vital : clés, portefeuille, téléphone", "estimatedMinutes": 1 },
+      { "title": "Mettre le chargeur et une bouteille d'eau dans le sac", "estimatedMinutes": 2 },
+      { "title": "Poser le sac et les chaussures directement près de la porte", "estimatedMinutes": 2 }
+    ]
+  },
+  {
+    "id": "bouger_corps",
+    "title": "Bouger un peu sans pression",
+    "category": "Bien-être",
+    "keywords": ["sport", "marcher", "marche", "balade", "etirements", "étirements", "yoga", "bouger", "courir"],
+    "steps": [
+      { "title": "Mettre une tenue confortable ou simplement ses baskets", "estimatedMinutes": 2 },
+      { "title": "Boire une gorgée d'eau et s'étirer les épaules", "estimatedMinutes": 1 },
+      { "title": "Faire juste 3 minutes de marche ou d'étirements doux", "estimatedMinutes": 3 }
+    ]
+  }
+]

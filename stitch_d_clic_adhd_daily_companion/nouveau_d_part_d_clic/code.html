@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nouveau départ — Déclic</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'terracotta': '#D97757',
+        'terracotta-container': '#FFEDE8',
+        'on-terracotta-container': '#7A2F15',
+        'slate-blue': '#5B7C99',
+        'slate-blue-container': '#EDF2F6',
+        'on-slate-blue-container': '#263B4D',
+        'light-primary': '#4A7C59',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF3E9',
+        'light-on-primary-container': '#1E5031',
+        'light-surface': '#F8F7F4',
+        'light-on-surface': '#1F2421',
+        'light-surface-container-low': '#F1EFEA',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-variant': '#5A605C',
+        'light-outline': '#8D928E',
+        'light-outline-variant': '#E6E4DD',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Lexend"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-gradient-to-b from-terracotta-container/55 via-light-surface to-light-surface flex flex-col justify-between px-page-margin pt-section pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Top Minimal Header & 2. Progress Indicator -->
+    <header class="flex flex-col items-center text-center gap-gutter-md">
+      <div class="w-11 h-11 rounded-full bg-terracotta-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md text-terracotta" aria-hidden="true">wb_twilight</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">Nouvelle journée, ardoise propre</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">Il reste 2 tâches d&#39;hier. Aucun retard, on choisit simplement la suite.</p>
+      </div>
+
+      <!-- 2. Progress Indicator -->
+      <div class="flex items-center gap-gutter-sm pt-gutter-xs" aria-label="Progression">
+        <div class="flex items-center gap-gutter-xs">
+          <span id="dot-1" class="w-6 h-1.5 rounded-full bg-terracotta transition-colors duration-state-change"></span>
+          <span id="dot-2" class="w-2 h-1.5 rounded-full bg-light-outline-variant transition-colors duration-state-change"></span>
+        </div>
+        <span id="step-counter" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">1 sur 2</span>
+      </div>
+    </header>
+
+    <!-- 3. Center Swipeable Decision Card -->
+    <main class="my-auto py-gutter-lg">
+      <article id="decision-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container border border-light-outline-variant rounded-2xl p-section flex flex-col items-center text-center gap-gutter-lg shadow-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant bg-light-surface-container-low px-gutter-md py-gutter-xs rounded-full">
+          PROPOSÉ HIER
+        </span>
+
+        <div class="flex flex-col items-center gap-gutter-md py-gutter-sm">
+          <h2 id="card-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+            Appeler le garagiste pour la révision
+          </h2>
+
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container tabular-nums">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">schedule</span>
+            <span id="card-duration" data-design-text-token="label-md" class="font-label text-label-md">5 min</span>
+          </span>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-light-outline-variant w-full flex items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">swipe</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Glisse ou choisis ci-dessous</span>
+        </div>
+      </article>
+    </main>
+
+    <!-- 4. Three Clear Action Buttons + 5. Quiet Escape Hatch Link -->
+    <footer class="flex flex-col gap-gutter-md">
+
+      <!-- Primary full-width sage green pill button -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="decision-btn w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label transition-opacity duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">wb_sunny</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md">On tente aujourd&#39;hui</span>
+      </button>
+
+      <!-- Two side-by-side soft outlined secondary buttons -->
+      <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="decision-btn h-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-full bg-slate-blue-container border border-slate-blue/30 text-on-slate-blue-container font-label transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-blue">
+          <span class="material-symbols-outlined text-title-md text-slate-blue" aria-hidden="true">move_to_inbox</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Dans le Vide-tête</span>
+        </button>
+
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="decision-btn h-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label transition-colors duration-state-change ease-state-change hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">On lâche prise</span>
+        </button>
+      </div>
+
+      <!-- 5. Quiet text link at the very bottom -->
+      <a href="../aujourdhui/Aujourdhui.html" class="self-center py-gutter-sm px-gutter-md rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span data-design-text-token="label-md" class="font-label text-label-md underline underline-offset-4">Tout remettre dans le Vide-tête</span>
+      </a>
+
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const tasks = [
+        { title: "Appeler le garagiste pour la révision", duration: "5 min" },
+        { title: "Répondre au mail de la banque", duration: "10 min" }
+      ];
+      let index = 0;
+
+      const titleEl = document.getElementById('card-title');
+      const durationEl = document.getElementById('card-duration');
+      const counterEl = document.getElementById('step-counter');
+      const dot1 = document.getElementById('dot-1');
+      const dot2 = document.getElementById('dot-2');
+
+      document.querySelectorAll('.decision-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (index === 0) {
+            index = 1;
+            if (titleEl) titleEl.textContent = tasks[1].title;
+            if (durationEl) durationEl.textContent = tasks[1].duration;
+            if (counterEl) counterEl.textContent = "2 sur 2";
+            if (dot1) {
+              dot1.classList.remove('w-6', 'bg-terracotta');
+              dot1.classList.add('w-2', 'bg-light-outline-variant');
+            }
+            if (dot2) {
+              dot2.classList.remove('w-2', 'bg-light-outline-variant');
+              dot2.classList.add('w-6', 'bg-terracotta');
+            }
+          } else {
+            index = 0;
+            if (titleEl) titleEl.textContent = tasks[0].title;
+            if (durationEl) durationEl.textContent = tasks[0].duration;
+            if (counterEl) counterEl.textContent = "1 sur 2";
+            if (dot1) {
+              dot1.classList.add('w-6', 'bg-terracotta');
+              dot1.classList.remove('w-2', 'bg-light-outline-variant');
+            }
+            if (dot2) {
+              dot2.classList.add('w-2', 'bg-light-outline-variant');
+              dot2.classList.remove('w-6', 'bg-terracotta');
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

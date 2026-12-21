@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Routines — Déclic</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'terracotta': '#D97757',
+        'terracotta-container': '#FFEDE8',
+        'on-terracotta-container': '#7A2F15',
+        'slate-blue': '#5B7C99',
+        'slate-blue-container': '#EDF2F6',
+        'on-slate-blue-container': '#263B4D',
+        'light-primary': '#4A7C59',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF3E9',
+        'light-on-primary-container': '#1E5031',
+        'light-surface': '#F8F7F4',
+        'light-on-surface': '#1F2421',
+        'light-surface-container-low': '#F1EFEA',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-variant': '#5A605C',
+        'light-outline': '#8D928E',
+        'light-outline-variant': '#E6E4DD',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Lexend"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col justify-between pb-28" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <main class="px-page-margin pt-section flex flex-col gap-gutter-xl">
+
+      <!-- 1. Top Header -->
+      <header class="flex items-center justify-between gap-gutter-sm">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Mes Routines</h1>
+
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-terracotta-container text-on-terracotta-container tabular-nums flex-shrink-0">
+          <span class="material-symbols-outlined text-title-md text-terracotta" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">24 victoires</span>
+        </span>
+      </header>
+
+      <!-- 2. Routine Tabs (Segmented Pill Selector) -->
+      <section aria-label="Moments de routine">
+        <div role="tablist" class="grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+          <button type="button" role="tab" aria-selected="true" class="routine-tab py-gutter-sm px-gutter-md rounded-full bg-light-surface-container text-light-on-surface font-label transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Matin</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="routine-tab py-gutter-sm px-gutter-md rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Soir</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="routine-tab py-gutter-sm px-gutter-md rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Départ</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. Energy Battery Selector Card -->
+      <section aria-label="Niveau d&#39;énergie" class="bg-light-surface-container border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Quelle est ta batterie aujourd&#39;hui ?</h2>
+
+        <div class="grid grid-cols-3 gap-gutter-sm items-stretch">
+          <!-- Tile 1: Survie (Selected) -->
+          <button type="button" data-mode="survie" aria-pressed="true" class="battery-tile h-full flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-lg bg-slate-blue-container border-2 border-slate-blue text-on-slate-blue-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-blue">
+            <span class="material-symbols-outlined text-headline-md text-slate-blue" aria-hidden="true">battery_2_bar</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-slate-blue-container">Survie</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-slate-blue-container tabular-nums">3 min</span>
+          </button>
+
+          <!-- Tile 2: Normale (Unselected) -->
+          <button type="button" data-mode="normale" aria-pressed="false" class="battery-tile h-full flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">battery_5_bar</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Normale</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">15 min</span>
+          </button>
+
+          <!-- Tile 3: Pleine (Unselected) -->
+          <button type="button" data-mode="pleine" aria-pressed="false" class="battery-tile h-full flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">battery_full</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Pleine</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">30 min</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. Adaptive Checklist Section -->
+      <section aria-label="Étapes adaptées" class="flex flex-col gap-gutter-md">
+
+        <!-- Gentle reassuring banner -->
+        <div class="bg-slate-blue-container rounded-lg px-gutter-lg py-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-slate-blue flex-shrink-0" aria-hidden="true">spa</span>
+          <p id="mode-banner" data-design-text-token="body-md" class="font-body text-body-md text-on-slate-blue-container text-pretty">
+            Mode Survie activé : l&#39;essentiel suffit largement aujourd&#39;hui.
+          </p>
+        </div>
+
+        <!-- 3 clean tactile step cards -->
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Card 1 (Checked, soft sage tint) -->
+          <article data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="routine-step-card bg-light-primary-container border border-light-primary/25 rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <button type="button" role="checkbox" aria-checked="true" aria-label="Marquer Boire un grand verre d&#39;eau comme fait" class="routine-checkbox w-6 h-6 rounded-full border-2 border-light-primary bg-light-primary flex-shrink-0 flex items-center justify-center transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-label-lg text-light-on-primary check-icon" aria-hidden="true">check</span>
+              </button>
+              <h3 data-design-text-token="title-md" class="step-label font-title text-title-md text-light-on-primary-container line-through">Boire un grand verre d&#39;eau</h3>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container bg-light-surface-container px-gutter-sm py-gutter-xs rounded-full tabular-nums flex-shrink-0">1 min</span>
+          </article>
+
+          <!-- Card 2 (Unchecked, active, with horodated helper tag) -->
+          <article data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="routine-step-card bg-light-surface-container border border-light-outline-variant rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <div class="flex items-start gap-gutter-md min-w-0">
+              <button type="button" role="checkbox" aria-checked="false" aria-label="Marquer Prendre mon traitement comme fait" class="routine-checkbox w-6 h-6 rounded-full border-2 border-light-primary flex-shrink-0 mt-0.5 flex items-center justify-center transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-label-lg text-light-on-primary hidden check-icon" aria-hidden="true">check</span>
+              </button>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <h3 data-design-text-token="title-md" class="step-label font-title text-title-md text-light-on-surface">Prendre mon traitement</h3>
+                <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-terracotta-container text-on-terracotta-container tabular-nums">
+                  <span class="material-symbols-outlined text-label-md" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Rappel 08h30</span>
+                </span>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full tabular-nums flex-shrink-0">1 min</span>
+          </article>
+
+          <!-- Card 3 (Unchecked) -->
+          <article data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="routine-step-card bg-light-surface-container border border-light-outline-variant rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <button type="button" role="checkbox" aria-checked="false" aria-label="Marquer Me brosser les dents comme fait" class="routine-checkbox w-6 h-6 rounded-full border-2 border-light-outline flex-shrink-0 flex items-center justify-center transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-label-lg text-light-on-primary hidden check-icon" aria-hidden="true">check</span>
+              </button>
+              <h3 data-design-text-token="title-md" class="step-label font-title text-title-md text-light-on-surface">Me brosser les dents</h3>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full tabular-nums flex-shrink-0">2 min</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Bottom primary pill button -->
+      <div class="pt-gutter-xs">
+        <a href="../temps-visible/TempsVisible.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label transition-opacity duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md">Lancer la routine guidée</span>
+        </a>
+      </div>
+
+    </main>
+
+    <!-- 6. Bottom Navigation Bar (4 tabs, matching Aujourd'hui & Vide-tête verbatim) -->
+    <nav aria-label="Navigation principale" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container border-t border-light-outline-variant px-gutter-sm py-gutter-sm z-20">
+      <ul class="grid grid-cols-4 items-center">
+        <li>
+          <a href="../aujourdhui/Aujourdhui.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change focus-visible:outline-none">
+            <span class="inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">today</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Aujourd&#39;hui</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vide-tete/VideTete.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change focus-visible:outline-none">
+            <span class="inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">psychology</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Vide-tête</span>
+          </a>
+        </li>
+        <li>
+          <a href="#routines" aria-current="page" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface focus-visible:outline-none">
+            <span class="inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">repeat</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Routines</span>
+          </a>
+        </li>
+        <li>
+          <a href="../temps-visible/TempsVisible.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change focus-visible:outline-none">
+            <span class="inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">timer</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Focus</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.routine-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('.routine-tab').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-light-surface-container', 'text-light-on-surface');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('bg-light-surface-container', 'text-light-on-surface');
+          tab.classList.remove('text-light-on-surface-variant');
+        });
+      });
+
+      const banner = document.getElementById('mode-banner');
+      const modeMessages = {
+        survie: "Mode Survie activé : l'essentiel suffit largement aujourd'hui.",
+        normale: "Mode Normale activé : un rythme doux et équilibré pour ton matin.",
+        pleine: "Mode Pleine énergie activé : profite de ton élan sans te presser."
+      };
+
+      document.querySelectorAll('.battery-tile').forEach(function (tile) {
+        tile.addEventListener('click', function () {
+          document.querySelectorAll('.battery-tile').forEach(function (t) {
+            t.setAttribute('aria-pressed', 'false');
+            t.classList.remove('bg-slate-blue-container', 'border-2', 'border-slate-blue', 'text-on-slate-blue-container');
+            t.classList.add('bg-light-surface', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          });
+          tile.setAttribute('aria-pressed', 'true');
+          tile.classList.remove('bg-light-surface', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          tile.classList.add('bg-slate-blue-container', 'border-2', 'border-slate-blue', 'text-on-slate-blue-container');
+          const mode = tile.getAttribute('data-mode');
+          if (banner && mode && modeMessages[mode]) {
+            banner.textContent = modeMessages[mode];
+          }
+        });
+      });
+
+      document.querySelectorAll('.routine-checkbox').forEach(function (box) {
+        box.addEventListener('click', function () {
+          const checked = box.getAttribute('aria-checked') === 'true';
+          const next = !checked;
+          box.setAttribute('aria-checked', String(next));
+          const icon = box.querySelector('.check-icon');
+          const card = box.closest('.routine-step-card');
+          const label = card ? card.querySelector('.step-label') : null;
+
+          if (next) {
+            box.classList.add('bg-light-primary', 'border-light-primary');
+            box.classList.remove('border-light-outline');
+            if (icon) icon.classList.remove('hidden');
+            if (card) {
+              card.classList.remove('bg-light-surface-container', 'border-light-outline-variant');
+              card.classList.add('bg-light-primary-container', 'border-light-primary/25');
+            }
+            if (label) {
+              label.classList.add('line-through', 'text-light-on-primary-container');
+              label.classList.remove('text-light-on-surface');
+            }
+          } else {
+            box.classList.remove('bg-light-primary');
+            if (icon) icon.classList.add('hidden');
+            if (card) {
+              card.classList.add('bg-light-surface-container', 'border-light-outline-variant');
+              card.classList.remove('bg-light-primary-container', 'border-light-primary/25');
+            }
+            if (label) {
+              label.classList.remove('line-through', 'text-light-on-primary-container');
+              label.classList.add('text-light-on-surface');
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
